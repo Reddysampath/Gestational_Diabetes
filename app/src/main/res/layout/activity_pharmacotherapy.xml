@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Top Layout with Arrow and Centered Logo -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- Back Arrow -->
+                <ImageView
+                    android:id="@+id/arrow_icon"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/img_9"
+                    android:onClick="onBackPressed"
+                    android:layout_gravity="start"/>
+            </LinearLayout>
+
+            <!-- Centered Logo -->
+            <ImageView
+                android:id="@+id/logo"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_gravity="center_horizontal"
+                android:src="@drawable/img_3"/>
+
+            <!-- Centered Title -->
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pharmaco Therapy"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginTop="10dp"
+                android:layout_gravity="center_horizontal"/>
+
+            <!-- Therapy Description with Image -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rounded_background"
+                android:padding="16dp"
+                android:layout_margin="10dp"
+                android:orientation="vertical">
+
+                <!-- Therapy Description Text with Light Blue Background -->
+                <TextView
+                    android:id="@+id/therapy_description"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Pharmacotherapy is a critical component of modern healthcare, utilizing pharmaceutical drugs to prevent, treat, or manage a wide range of diseases and medical conditions. It plays a vital role in both acute and chronic illnesses, including infections, cardiovascular diseases, diabetes, cancer, neurological disorders, and mental health conditions. Medications function through various mechanisms, such as targeting specific cellular receptors, modulating biochemical pathways, or restoring deficient substances in the body. The effectiveness of pharmacotherapy depends on factors like drug formulation, dosage, patient adherence, and individual responses, which can be influenced by genetics, metabolism, and pre-existing conditions. With advancements in pharmacology, personalized medicine and pharmacogenomics are revolutionizing treatment approaches by tailoring drug therapy based on an individual’s genetic profile, improving efficacy and reducing adverse effects. However, challenges such as drug resistance, side effects, polypharmacy (the use of multiple medications), and medication non-compliance pose significant concerns in clinical practice. Additionally, ethical considerations, drug interactions, regulatory policies, and accessibility to medications play a crucial role in ensuring safe and effective pharmacotherapy. As research and technology continue to evolve, the field is advancing toward more targeted and efficient treatments, improving patient outcomes and overall healthcare quality."
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:layout_marginTop="10dp"
+                    android:padding="10dp"
+                    android:background="@color/light_blue"/>  <!-- Light Blue Background -->
+
+                <!-- Therapy Image -->
+                <ImageView
+                    android:id="@+id/therapy_image"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ic_therapyimage"
+                    android:layout_marginTop="10dp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+
+
+</LinearLayout>

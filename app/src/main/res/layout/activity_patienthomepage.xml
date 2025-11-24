@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/patientHomePageRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".PatientHomePage">
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="80dp"> <!-- Extra padding to avoid overlap with bottom navigation -->
+
+            <!-- App Logo at the Top -->
+            <ImageView
+                android:id="@+id/logoImageView"
+                android:layout_width="160dp"
+                android:layout_height="160dp"
+                android:layout_marginTop="40dp"
+                android:layout_gravity="center"
+                android:src="@drawable/img_3"
+                android:contentDescription="@string/app_name" />
+            <TextView
+                android:id="@+id/tvPatientId"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Patient ID: "
+                android:textSize="16sp"
+                android:layout_marginTop="12dp"
+                android:layout_marginStart="16dp" />
+
+
+            <!-- Main Content Area -->
+            <LinearLayout
+                android:id="@+id/contentLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:background="@drawable/rounded_top_background1"
+                android:orientation="vertical">
+
+                <!-- Feature Buttons Grid -->
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="2"
+                    android:rowCount="5"
+                    android:alignmentMode="alignMargins"
+                    android:columnOrderPreserved="false"
+                    android:padding="8dp">
+
+                    <!-- Row 1 -->
+                    <Button
+                        android:id="@+id/btnBloodGlucose"
+                        android:layout_width="0dp"
+                        android:layout_height="120dp"
+                        android:layout_margin="8dp"
+                        android:layout_columnWeight="1"
+                        android:text="Blood Glucose"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/white"
+                        android:backgroundTint="@color/primaryColor"
+                        android:elevation="4dp"
+                        android:background="@drawable/rounded_button_background"/>
+
+                    <Button
+                        android:id="@+id/btnWeightGain"
+                        android:layout_width="0dp"
+                        android:layout_height="120dp"
+                        android:layout_margin="8dp"
+                        android:layout_columnWeight="1"
+                        android:text="Weight Gain"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/white"
+                        android:backgroundTint="@color/primaryColor"
+                        android:elevation="4dp"
+                        android:background="@drawable/rounded_button_background"/>
+
+                    <!-- Row 2 -->
+                    <Button
+                        android:id="@+id/btnExercise"
+                        android:layout_width="0dp"
+                        android:layout_height="120dp"
+                        android:layout_margin="8dp"
+                        android:layout_columnWeight="1"
+                        android:text="Exercise"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/white"
+                        android:backgroundTint="@color/primaryColor"
+                        android:elevation="4dp"
+                        android:background="@drawable/rounded_button_background"/>
+
+                    <Button
+                        android:id="@+id/btnFetalKick"
+                        android:layout_width="0dp"
+                        android:layout_height="120dp"
+                        android:layout_margin="8dp"
+                        android:layout_columnWeight="1"
+                        android:text="Fetal Kick"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/white"
+                        android:backgroundTint="@color/primaryColor"
+                        android:elevation="4dp"
+                        android:background="@drawable/rounded_button_background"/>
+
+                    <!-- Row 3 -->
+                    <Button
+                        android:id="@+id/btnTherapy"
+                        android:layout_width="0dp"
+                        android:layout_height="120dp"
+                        android:layout_margin="8dp"
+                        android:layout_columnWeight="1"
+                        android:text="Therapy"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/white"
+                        android:backgroundTint="@color/primaryColor"
+                        android:elevation="4dp"
+                        android:background="@drawable/rounded_button_background"/>
+
+                    <Button
+                        android:id="@+id/btnDoctorReport"
+                        android:layout_width="0dp"
+                        android:layout_height="120dp"
+                        android:layout_margin="8dp"
+                        android:layout_columnWeight="1"
+                        android:text="Doctor Report"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/white"
+                        android:backgroundTint="@color/primaryColor"
+                        android:elevation="4dp"
+                        android:background="@drawable/rounded_button_background"/>
+
+                    <!-- Row 4 - Patient Details spans both columns -->
+                    <Button
+                        android:id="@+id/btnDetails"
+                        android:layout_width="0dp"
+                        android:layout_height="120dp"
+                        android:layout_margin="8dp"
+                        android:layout_columnSpan="2"
+                        android:layout_columnWeight="1"
+                        android:text="Patient Details"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/white"
+                        android:backgroundTint="@color/primaryColor"
+                        android:elevation="4dp"
+                        android:background="@drawable/rounded_button_background"/>
+                </GridLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Custom Bottom Navigation -->
+    <RelativeLayout
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true"
+        android:background="@color/white"
+        android:elevation="8dp"
+        android:paddingTop="5dp">
+
+        <!-- Home Button -->
+        <LinearLayout
+            android:id="@+id/home_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="40dp"
+            android:layout_centerVertical="true"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/home_button"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/img_13"
+                android:background="@android:color/transparent"
+                android:contentDescription="Home"/>
+
+            <TextView
+                android:id="@+id/home_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Home"
+                android:textSize="14sp"
+                android:textColor="@color/black"
+                android:gravity="center"/>
+        </LinearLayout>
+
+        <!-- Profile Button -->
+        <LinearLayout
+            android:id="@+id/profile_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/profile_button"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/img_7"
+                android:background="@android:color/transparent"
+                android:contentDescription="Profile"/>
+
+            <TextView
+                android:id="@+id/profile_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Profile"
+                android:textSize="14sp"
+                android:textColor="@color/black"
+                android:gravity="center"/>
+        </LinearLayout>
+
+        <!-- Settings Button -->
+        <LinearLayout
+            android:id="@+id/settings_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="40dp"
+            android:layout_centerVertical="true"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/settings_button"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/img_12"
+                android:background="@android:color/transparent"
+                android:contentDescription="Settings"/>
+
+            <TextView
+                android:id="@+id/settings_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Settings"
+                android:textSize="14sp"
+                android:textColor="@color/black"
+                android:gravity="center"/>
+        </LinearLayout>
+    </RelativeLayout>
+
+</RelativeLayout>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+
+
+
+    <!-- Doctor Mom Logo (Increased Size) -->
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:src="@drawable/img_3" />
+
+    <!-- Rounded Background with Light Blue Color -->
+    <RelativeLayout
+        android:id="@+id/roundedBackground"
+        android:layout_width="match_parent"
+        android:layout_height="450dp"
+        android:layout_below="@id/logo"
+        android:background="#ADD8E6"
+        android:layout_marginTop="20dp">
+    </RelativeLayout>
+
+    <!-- Success Dialog -->
+    <RelativeLayout
+        android:id="@+id/successDialog"
+        android:layout_width="320dp"
+        android:layout_height="220dp"
+        android:background="@drawable/rounded_button"
+        android:layout_centerInParent="true"
+        android:elevation="10dp">
+
+        <!-- Close Button -->
+        <ImageView
+            android:id="@+id/closeDialog"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentEnd="true"
+            android:layout_margin="10dp"
+            android:src="@drawable/img_11" />
+
+        <!-- Success Text (plain text, not a button) -->
+        <TextView
+            android:id="@+id/successMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Successful"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="#333333"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="40dp" />
+
+        <!-- Patient ID Created Message -->
+        <TextView
+            android:id="@+id/patientCreatedText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Patient Id created Successfully"
+            android:textSize="18sp"
+            android:textColor="#666666"
+            android:layout_below="@id/successMessage"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp" />
+
+        <!-- Done Button -->
+        <!-- Done Button (height increased to meet 48dp min touch target) -->
+        <Button
+            android:id="@+id/doneButton"
+            android:layout_width="120dp"
+            android:layout_height="48dp"
+            android:layout_below="@id/patientCreatedText"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/rounded_button"
+            android:text="Done"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#00BFFF"/>
+    </RelativeLayout>
+</RelativeLayout>

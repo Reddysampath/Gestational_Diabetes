@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#E3F2FD">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/textTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Blood Sugar Test Reminder :"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:textColor="#000"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"/>
+
+    <!-- Alarm Switches -->
+    <Switch
+        android:id="@+id/switchAlarm1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textTitle"
+        android:layout_marginTop="20dp"
+        android:text="After 1 Hour"
+        android:textSize="18sp"
+        android:textColor="#000"/>
+
+    <Switch
+        android:id="@+id/switchAlarm2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/switchAlarm1"
+        android:layout_marginTop="10dp"
+        android:text="After 2 Hours"
+        android:textSize="18sp"
+        android:textColor="#000"/>
+
+    <Switch
+        android:id="@+id/switchAlarm3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/switchAlarm2"
+        android:layout_marginTop="10dp"
+        android:text="After Snacks"
+        android:textSize="18sp"
+        android:textColor="#000"/>
+
+    <Switch
+        android:id="@+id/switchAlarm4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/switchAlarm3"
+        android:layout_marginTop="10dp"
+        android:text="Daily Fasting Reminder"
+        android:textSize="18sp"
+        android:textColor="#000"/>
+
+    <Switch
+        android:id="@+id/switchAlarm5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/switchAlarm4"
+        android:layout_marginTop="10dp"
+        android:text="After Fasting"
+        android:textSize="18sp"
+        android:textColor="#000"/>
+
+    <!-- Target Glucose Title -->
+    <TextView
+        android:id="@+id/targetGlucoseTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/switchAlarm5"
+        android:layout_marginTop="20dp"
+        android:text="Target Glucose Level"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:background="#FFEBEE"
+        android:padding="12dp"
+        android:textColor="#000"/>
+
+    <!-- Glucose Input Section -->
+    <LinearLayout
+        android:id="@+id/glucoseInputSection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/targetGlucoseTitle"
+        android:layout_marginTop="15dp"
+        android:layout_above="@id/bottom_navigation"
+        android:orientation="vertical">
+
+        <!-- After Fasting -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="15dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="After fasting:"
+                android:textSize="18sp"
+                android:textColor="#000"/>
+
+            <EditText
+                android:id="@+id/etAfterFasting"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:minHeight="40dp"
+                android:hint="mg/dl"
+                android:inputType="numberDecimal"
+                android:textSize="16sp"
+                android:background="#FFFFFF"
+                android:padding="6dp"/>
+        </LinearLayout>
+
+        <!-- 1 Hour After Meal -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="15dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="1h after meal:"
+                android:textSize="18sp"
+                android:textColor="#000"/>
+
+            <EditText
+                android:id="@+id/etOneHourAfterMeal"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:minHeight="40dp"
+                android:hint="mg/dl"
+                android:inputType="numberDecimal"
+                android:textSize="16sp"
+                android:background="#FFFFFF"
+                android:padding="6dp"/>
+        </LinearLayout>
+
+        <!-- 2 Hours After Meal -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="15dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="2h after meal:"
+                android:textSize="18sp"
+                android:textColor="#000"/>
+
+            <EditText
+                android:id="@+id/etTwoHoursAfterMeal"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:minHeight="40dp"
+                android:hint="mg/dl"
+                android:inputType="numberDecimal"
+                android:textSize="16sp"
+                android:background="#FFFFFF"
+                android:padding="6dp"/>
+        </LinearLayout>
+
+        <!-- Before Meal -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="15dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Before meal:"
+                android:textSize="18sp"
+                android:textColor="#000"/>
+
+            <EditText
+                android:id="@+id/etBeforeMeal"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:minHeight="40dp"
+                android:hint="mg/dl"
+                android:inputType="numberDecimal"
+                android:textSize="16sp"
+                android:background="#FFFFFF"
+                android:padding="6dp"/>
+        </LinearLayout>
+
+        <!-- Minimum Glucose Level -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="15dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Minimum:"
+                android:textSize="18sp"
+                android:textColor="#000"/>
+
+            <EditText
+                android:id="@+id/etMinimumGlucose"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:minHeight="40dp"
+                android:hint="mg/dl"
+                android:inputType="numberDecimal"
+                android:textSize="16sp"
+                android:background="#FFFFFF"
+                android:padding="4dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Bottom Navigation -->
+    <!-- Bottom Navigation -->
+    <RelativeLayout
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true"
+        android:background="@color/white"
+        android:elevation="8dp">
+
+        <!-- Home Button (Left) -->
+        <LinearLayout
+            android:id="@+id/home_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="40dp"
+            android:layout_centerVertical="true"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/home_button"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/img_13"
+                android:background="@android:color/transparent"
+                android:contentDescription="Home"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Home"
+                android:textSize="14sp"
+                android:textColor="@color/black"/>
+        </LinearLayout>
+
+        <!-- Profile Button (Center) -->
+        <LinearLayout
+            android:id="@+id/profile_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/profile_button"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/img_7"
+                android:background="@android:color/transparent"
+                android:contentDescription="Profile"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Profile"
+                android:textSize="14sp"
+                android:textColor="@color/black"/>
+        </LinearLayout>
+
+        <!-- Settings Button (Right) -->
+        <LinearLayout
+            android:id="@+id/settings_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="40dp"
+            android:layout_centerVertical="true"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/settings_button"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/img_12"
+                android:background="@android:color/transparent"
+                android:contentDescription="Settings"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Settings"
+                android:textSize="14sp"
+                android:textColor="@color/black"/>
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

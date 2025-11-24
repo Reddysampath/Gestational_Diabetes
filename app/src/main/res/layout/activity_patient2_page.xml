@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#B2E0F5"
+    android:padding="20dp">
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:src="@drawable/img_3"
+        android:layout_gravity="center"
+        android:contentDescription="Doctor Mom Logo" />
+
+    <!-- Rectangle Container (CardView for Rounded Corners) -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="8dp"
+        android:background="#B2E0F5"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="20dp">
+
+            <!-- Question Text -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Are you on any oral Hyperglycemic Agents (or) Insulin?"
+                android:textSize="18sp"
+                android:textColor="#000000"
+                android:padding="20dp"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <!-- Buttons Layout -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:paddingTop="20dp">
+
+                <!-- Yes Button -->
+                <Button
+                    android:id="@+id/btnYes"
+                    android:layout_width="100dp"
+                    android:layout_height="50dp"
+                    android:text="Yes"
+                    android:textSize="16sp"
+                    android:textColor="#000000"
+                    android:backgroundTint="#FCE4EC"
+                    android:layout_margin="10dp" />
+
+                <!-- No Button -->
+                <Button
+                    android:id="@+id/btnNo"
+                    android:layout_width="100dp"
+                    android:layout_height="50dp"
+                    android:text="No"
+                    android:textSize="16sp"
+                    android:textColor="#000000"
+                    android:backgroundTint="#FCE4EC"
+                    android:layout_margin="10dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

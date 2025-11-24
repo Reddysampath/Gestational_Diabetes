@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    tools:context=".CreatePatientProfileActivity">
+
+    <!-- Main content in a LinearLayout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_centerInParent="true"
+        android:padding="16dp">
+
+        <!-- Logo -->
+        <ImageView
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:src="@drawable/img_3"
+            android:contentDescription="Doctor Mom Logo"
+            android:layout_marginBottom="5dp"
+            android:layout_marginTop="-15dp"/>
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CREATE NEW PATIENT ID"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginBottom="5dp"
+            android:layout_marginTop="-10dp"/>
+
+        <!-- Username Field -->
+        <EditText
+            android:id="@+id/editTextPatientID"
+            android:layout_width="320dp"
+            android:layout_height="45dp"
+            android:background="@drawable/rounded_button_patient_profile"
+            android:hint="Generated Patient ID"
+            android:padding="10dp"
+            android:textSize="16sp"
+            android:elevation="4dp"
+            android:focusable="false"
+            android:clickable="false"
+            android:layout_marginBottom="5dp"/>
+
+        <!-- Password Label -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="USERNAME"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginBottom="3dp"/>
+
+        <!-- Password Field -->
+        <EditText
+            android:id="@+id/editTextUsernameame"
+            android:layout_width="320dp"
+            android:layout_height="45dp"
+            android:hint="Enter Name"
+            android:background="@drawable/rounded_button_patient_profile"
+            android:inputType="textPersonName"
+            android:padding="10dp"
+            android:textSize="16dp"
+            android:elevation="4dp"
+            android:layout_marginBottom="5dp"/>
+
+        <!-- Next Button -->
+        <Button
+            android:id="@+id/btnNext"
+            android:layout_width="180dp"
+            android:layout_height="45dp"
+            android:background="@drawable/rounded_button_patient_profile"
+            android:text="NEXT"
+            android:textSize="18sp"
+            android:textColor="@android:color/black"
+            android:elevation="4dp"
+            android:layout_marginTop="2dp"/>
+    </LinearLayout>
+
+    <!-- Single Back button at bottom (moved up) -->
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="120dp"
+        android:layout_height="40dp"
+        android:layout_above="@+id/bottomSpace"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/rounded_button_patient_profile"
+        android:text="Back"
+        android:textSize="16sp"
+        android:textColor="@android:color/black"
+        android:elevation="4dp"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- Invisible view to help position the back button -->
+    <View
+        android:id="@+id/bottomSpace"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_alignParentBottom="true"/>
+
+</RelativeLayout>

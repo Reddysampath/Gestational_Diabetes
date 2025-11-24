@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Background Color -->
+    <solid android:color="#B3E5FC"/> <!-- Light Blue Color -->
+
+    <!-- Rounded Corners -->
+    <corners android:radius="20dp"/>
+
+    <!-- Optional: Add Border -->
+    <stroke android:width="2dp" android:color="#81D4FA"/>
+
+    <!-- Optional: Padding Inside -->
+    <padding android:left="10dp" android:right="10dp" android:top="5dp" android:bottom="5dp"/>
+
+
+        android:shape="rectangle">
+        <solid android:color="#B3E5FC"/>
+        <corners android:radius="30dp"/>
+
+
+        android:shape="rectangle">
+        <solid android:color="#FFFFFF"/>
+        <corners android:radius="20dp"/>
+        <shadowColor android:color="#99000000"/>
+
+
+
+        <solid android:color="@color/white"/>
+        <corners android:radius="10dp"/>
+        <stroke android:width="2dp" android:color="@color/gray"/>
+        <padding android:left="12dp" android:right="12dp"/>
+
+
+
+
+
+</shape>

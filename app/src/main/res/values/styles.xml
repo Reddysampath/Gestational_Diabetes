@@ -1,0 +1,26 @@
+<resources>
+    <!-- Base theme -->
+    <style name="Theme.GestationalDiabetes" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="android:windowBackground">@color/windowBackground</item>
+
+        <!-- Reference the separate style here if needed -->
+        <item name="textInputStyle">@style/FloatingLabelStyle</item>
+    </style>
+
+    <!-- Separate style definition (not nested) -->
+    <style name="FloatingLabelStyle" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">#80FFFFFF</item>
+        <item name="hintTextColor">#B3FFFFFF</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusTopStart">8dp</item>
+
+    </style>
+</resources>

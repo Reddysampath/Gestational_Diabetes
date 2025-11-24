@@ -1,0 +1,111 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.gestational_diabetes">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-feature android:glEsVersion="0x00020000" android:required="true"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM"/>
+
+    <application
+        android:name=".MyApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:hardwareAccelerated="true"
+        android:largeHeap="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.GestationalDiabetes"
+        tools:targetApi="33">
+        <receiver android:name=".NotificationReceiver" />
+
+<!-- Launch WelcomePage instead of MainActivity -->
+        <activity
+            android:name=".WelcomePage"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Keep MainActivity without the launcher -->
+        <activity android:name=".MainActivity" android:exported="true"/>
+        <activity
+            android:name=".DoctorHomePage"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name=".DoctorHomePage"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.example.gestational_diabetes.NEW_PATIENT" />
+            </intent-filter>
+        </receiver>
+        <activity android:name=".LoginPage" android:exported="true"/>
+        <activity android:name=".DoctorLoginActivity" android:exported="true"/>
+        <activity android:name=".PatientLoginActivity" android:exported="true"/>
+        <activity android:name=".CreatePatientProfileActivity" android:exported="true"/>
+        <activity android:name=".PatientHistoryActivity" android:windowSoftInputMode="adjustResize" android:exported="true"/>
+        <activity android:name=".DoctorView2Page" android:exported="true"/>
+        <activity android:name=".FetalKickCountEntry" android:exported="true"/>
+
+        <activity
+            android:name=".PatientRegisterActivity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".PatientDetailEnterActivity" android:exported="true"/>
+        <activity android:name=".LaboratoryTestActivity" android:exported="true"/>
+        <activity android:name=".Patient2PageActivity" android:exported="true"/>
+        <activity android:name=".DrugNameEnterActivity" android:exported="true"/>
+        <activity android:name=".SettingsActivity" android:exported="true"/>
+        <activity android:name=".TherapyActivity" android:exported="true"/>
+        <activity android:name=".PatientHomePage" android:exported="true"/>
+        <activity android:name=".FetalKickActivity" android:exported="true"/>
+        <activity android:name=".FetalKickHistory" android:exported="true"/>
+        <activity android:name=".BloodglucoseEntry" android:exported="true"/>
+        <activity android:name=".BloodGlucoseHistory" android:exported="true"/>
+        <activity android:name=".PatientSuccessActivity" android:exported="true"/>
+        <activity android:name=".Pharmacotherapy" android:exported="true"/>
+        <activity android:name=".MedicalTherapy" android:exported="true"/>
+        <activity android:name=".WeightGainActivity" android:exported="true"/>
+        <activity android:name=".BloodGlucoseSuccessMessage" android:exported="true"/>
+        <activity android:name=".PatientidSuccessActivity" android:exported="true"/>
+        <activity android:name=".PatientReportActivity" android:exported="true"/>
+        <activity android:name=".DoctorView4Page" android:exported="true"/>
+        <activity android:name=".DoctorProfileActivity" android:exported="true"/>
+        <activity android:name=".DoctorView3Page" android:exported="true"/>
+        <activity android:name=".DoctorReportActivity" android:exported="true"/>
+        <activity android:name=".BloodGlucoseHistoryPatientView" android:exported="true"/>
+        <activity android:name=".WeightGainHistoryPatientView" android:exported="true"/>
+        <activity android:name=".FetalKickHistoryPatientView" android:exported="true"/>
+        <activity android:name=".DatabaseHelper" android:exported="true"/>
+        <activity android:name=".PatientProfileActivity" android:exported="true"/>
+        <activity android:name=".VideoPlayerActivity" android:exported="true"/>
+            <activity android:name=".WeightGainHistory" android:exported="true"/>
+        <!-- RemainderReceiver should be a BroadcastReceiver -->
+        <receiver android:name=".RemainderReceiver" android:exported="true"/>
+        <receiver android:name=".NotificationReceiver" />
+
+        <activity
+            android:name=".DoctorRegistrationActivity"
+            android:windowSoftInputMode="adjustResize"
+            android:exported="true"/>
+
+
+    </application>
+
+</manifest>

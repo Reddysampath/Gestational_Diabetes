@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="30dp"
+    android:background="@android:color/white">
+
+    <!-- Large Logo with Shadow -->
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:src="@drawable/img_3"
+        android:contentDescription="App Logo"
+        android:layout_marginBottom="30dp"
+        android:elevation="8dp"/>
+
+    <!-- Username Field with Unique Styling -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Username :"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="#000000"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/username"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@drawable/rounded_input_field"
+        android:padding="15dp"
+        android:textSize="16sp"
+        android:inputType="text"
+        android:layout_marginBottom="25dp"
+        android:drawableStart="@drawable/img_7"
+        android:drawablePadding="10dp"/>
+
+    <!-- Password Field with Unique Styling -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Password:"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="#000000"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@drawable/rounded_input_field"
+        android:padding="15dp"
+        android:textSize="16sp"
+        android:inputType="textPassword"
+        android:layout_marginBottom="35dp"
+        android:drawableStart="@drawable/img"
+        android:drawablePadding="10dp"/>
+
+    <!-- Register Section with Accent Styling -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="25dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Don't have an account?"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"/>
+
+        <Button
+            android:id="@+id/registerButton"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="REGISTER"
+            android:textSize="14sp"
+            android:textColor="@android:color/white"
+            android:background="@drawable/rounded_button_green_accent"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:layout_marginStart="12dp"/>
+    </LinearLayout>
+
+    <!-- Prominent Login Button -->
+    <Button
+        android:id="@+id/Login"
+        android:layout_width="180dp"
+        android:layout_height="55dp"
+        android:text="LOGIN"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:background="@drawable/rounded_button_blue_gradient"
+        android:layout_marginTop="15dp"
+        android:elevation="4dp"/>
+</LinearLayout>

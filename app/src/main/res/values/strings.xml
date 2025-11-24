@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Doctor Mom</string>
+    <string name="get_started">Get Started</string>
+    <string name="logo_desc">Doctor Mom Logo</string>
+    <string name="app_logo">App Logo</string>
+    <string name="blood_glucose">Blood Glucose Tracking</string>
+    <string name="weight_gain">Weight Gain Tracking</string>
+    <string name="exercise">Exercise Tracking</string>
+    <string name="fetal_kick">Fetal Kick Count</string>
+    <string name="therapy">Therapy</string>
+    <string name="doctor_report">Doctor Report</string>
+
+        <string name="blood_glucose_history">Blood Glucose History</string>
+        <string name="no_glucose_data">No glucose records found</string>
+
+
+    <string-array name="gender_options">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="chronic_conditions">
+        <item>Diabetes</item>
+        <item>Gestational Diabetes Mellitus</item>
+        <item>Gestational Diabetes Hypertension</item>
+    </string-array>
+</resources>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Top Layout with Arrow and Centered Logo -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- Back Arrow -->
+                <ImageView
+                    android:id="@+id/arrow_icon"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/img_9"
+                    android:onClick="onBackPressed"
+                    android:layout_gravity="start"/>
+            </LinearLayout>
+
+            <!-- Centered Logo -->
+            <ImageView
+                android:id="@+id/logo"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_gravity="center_horizontal"
+                android:src="@drawable/img_3"/>
+
+            <!-- Centered Title -->
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Medical Nutrition Therapy"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginTop="10dp"
+                android:layout_gravity="center_horizontal"/>
+
+            <!-- Therapy Description with Image -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rounded_background"
+                android:padding="16dp"
+                android:layout_margin="10dp"
+                android:orientation="vertical">
+
+                <!-- Therapy Description Text with Light Blue Background -->
+                <TextView
+                    android:id="@+id/therapy_description"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Medical Nutrition Therapy (MNT)
+Medical Nutrition Therapy (MNT) is a specialized approach to managing and preventing diseases through individualized dietary plans and nutritional guidance. It is primarily used for conditions like diabetes, cardiovascular diseases, gastrointestinal disorders, and kidney diseases. MNT is provided by registered dietitians or nutritionists who assess a patient’s dietary habits, medical history, and nutritional needs to develop a customized plan.
+
+Key Components of MNT:
+- Assessment: Evaluating a patient’s medical condition, lifestyle, and nutritional deficiencies.
+- Diagnosis: Identifying nutrition-related problems and their impact on health.
+- Intervention: Developing personalized meal plans, recommending dietary changes, and setting health goals.
+- Monitoring and Evaluation: Tracking progress, making necessary adjustments, and ensuring adherence to the nutrition plan.
+
+Benefits of MNT:
+✔ Helps manage chronic diseases like diabetes and hypertension.
+✔ Improves digestion and metabolism.
+✔ Supports weight management and overall well-being.
+✔ Enhances immunity and prevents malnutrition."
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:layout_marginTop="10dp"
+                    android:padding="10dp"
+                    android:background="@color/light_blue"/>  <!-- Light Blue Background -->
+
+                <!-- Therapy Image -->
+                <ImageView
+                    android:id="@+id/therapy_image"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ic_medical_therapy"
+                    android:layout_marginTop="10dp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
