@@ -23,7 +23,6 @@ manage related information.
 -   Doctor reports
 -   Medical therapy and related information
 -   Exercise/resource videos
--   Reminder and notification settings
 
 ### Doctor Features
 
@@ -35,7 +34,6 @@ manage related information.
 -   View fetal kick count history
 -   Enter laboratory test information
 -   Add/view patient reports
--   View and manage therapy or drug-related information
 
 ## Tech Stack
 
@@ -49,13 +47,6 @@ manage related information.
 -   Material Components
 -   View Binding
 
-### Networking
-
--   Retrofit
--   OkHttp
--   Volley
--   Gson
-
 ### Media
 
 -   AndroidX Media/ExoPlayer for video playback
@@ -64,7 +55,6 @@ manage related information.
 
 -   MySQL for server-side application data
 -   PHP-based backend endpoints
--   SQLite for selected local application data
 
 ## How the Application Works
 
@@ -124,11 +114,6 @@ screens for patients and doctors.
 
 Doctors can enter laboratory test information and create reports.
 Patients can access their available reports through the application.
-
-### Reminders and Notifications
-
-The application includes reminder/notification functionality for
-scheduled activities and user-configurable settings.
 
 ### Educational Resources
 
